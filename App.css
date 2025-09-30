@@ -1,0 +1,107 @@
+/* General container */
+.todo-container {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 30px;
+  border-radius: 24px;
+  
+  background:url("C:\Users\LENOVO\Desktop\nodejs\day4\images.jpg");
+  background-size:cover;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+/* Title */
+.todo-title {
+  font-size: 2.8rem;
+  margin-bottom: 30px;
+  color: hwb(0 82% 11%);
+}
+
+/* Empty tasks message */
+.no-tasks {
+  font-size: 2rem;
+  color: #777;
+  margin-top: 10px;
+}
+
+/* Add task section */
+.add-task {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 10px;
+}
+
+.add-task input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 1.2rem;
+  outline: none;
+}
+
+.add-task input:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 4px hsla(122, 59%, 73%, 0.3);
+}
+
+.add-btn {
+  background: #4caf50;
+  border: none;
+  color: hwb(0 100% 0%);
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-btn:hover {
+  background: #388e3c;
+}
+
+/* Task list */
+.task-list {
+  list-style: none;
+  padding: 10px;
+  margin: 5px;
+}
+
+/* Each task item */
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.task-item:hover {
+  background: #e8f5e9;
+  transform: scale(1.01);
+}
+
+/* Delete button */
+.delete-btn {
+  background: #ff4d4d;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.delete-btn:hover {
+  background: #cc0000;
+}
